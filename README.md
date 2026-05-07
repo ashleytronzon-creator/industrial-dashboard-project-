@@ -15,11 +15,17 @@ It integrates:
 The system helps improve production efficiency, reduce errors, and support data-driven industrial decision-making.
 
 GROUP MEMBERS: 
+
 HARO, AILEEN G.                                         
+
 HERNANDEZ, MARINEL M.                                                  
+
 SAPIENDANTE, KRISTINNA CARISSA R.                
+
 SUPEDA, EARON JHAN A. 
+
 TRONZON, ASHLEY V. 
+ 
 UMAYAM, MARA LYNZEE D. 
 
 ---
